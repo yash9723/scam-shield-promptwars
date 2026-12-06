@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="A private, local-first scam message checker. Understand the warning signs before you act."><title>Scam Shield | Check a suspicious message</title><link rel="stylesheet" href="style.css"><script defer src="model.js"></script><script defer src="app.js"></script></head>
+<body><header class="top"><div class="wrap nav"><a class="brand" href="./" aria-label="Scam Shield home"><span class="mark" aria-hidden="true">◇</span> Scam<span>Shield</span></a><span class="private"><i aria-hidden="true"></i> On-device analysis</span></div></header>
+<main class="wrap">
+<section class="hero" aria-labelledby="title"><p class="eyebrow"><span></span> DIGITAL SAFETY TOOL</p><h1 id="title">Think before<br>you <em>tap.</em></h1><p class="intro">Paste an English text message or email. Get a risk check, clear reasons, and a safer next step before you click, pay, or reply.</p></section>
+<section class="workspace" aria-label="Scam checker">
+<form id="checker" class="card input-card"><div class="card-head"><span class="step">01</span><div><h2>Check a message</h2><p>Leave out names, account numbers and codes.</p></div></div>
+<label class="visually-hidden" for="message">Message to check</label><textarea id="message" maxlength="4000" placeholder="Paste the message you received…" required></textarea>
+<div class="input-foot"><button id="clear" type="button" class="clear">Clear</button><span id="count">0 / 4000</span></div>
+<div class="samples"><span>Try an example:</span><button type="button" data-example="parcel">Parcel scam</button><button type="button" data-example="otp">OTP request</button><button type="button" data-example="routine">Routine reminder</button></div>
+<button type="submit" class="primary">Analyze message <span aria-hidden="true">↗</span></button>
+</form>
+<section class="card result-card" aria-labelledby="result-title"><div class="card-head"><span class="step">02</span><div><h2 id="result-title">Read the signals</h2><p>Risk screening, not identity verification.</p></div></div>
+<div id="result" aria-live="polite"><div class="empty"><div aria-hidden="true" class="scan">⌁</div><p><strong>Your risk check will appear here.</strong></p><p>Try a sample to see how it works.</p></div></div>
+</section></section>
+<section class="bottom" aria-label="Important information"><div><h2>What stays private?</h2><p>Message text is analyzed in this browser only. It isn’t stored or sent to a server. Links are never opened.</p></div><div><h2>How it works</h2><p>A small text classifier learns patterns from labeled examples. A separate safety checklist highlights specific warning signs. Neither verifies the sender.</p></div></section>
+<footer>Scam Shield <span>•</span> Educational prototype <span>•</span> Not a guarantee that a message is safe</footer>
+</main></body></html>
